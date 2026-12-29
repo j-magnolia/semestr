@@ -41,8 +41,8 @@ The formatted date.
 
 ``` r
 format_class_date(Sys.Date())
-#> [1] "Oct. 1"
+#> [1] "Dec. 29"
 
 format_class_day_date(Sys.Date())
-#> [1] "Thu., Oct. 1"
+#> [1] "Tue., Dec. 29"
 ```

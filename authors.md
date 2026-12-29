@@ -11,13 +11,13 @@ Source:
 [`DESCRIPTION`](https://github.com/j-magnolia/semestr/blob/main/DESCRIPTION)
 
 Gilligan J (2026). *semestr: Generate Assignments for a Semester from a
-SQLlite Database*. R package version 0.6.1,
+SQLlite Database*. R package version 0.6.2,
 <https://j-magnolia.github.io/semestr/>.
 
     @Manual{,
       title = {semestr: Generate Assignments for a Semester from a SQLlite Database},
       author = {J. Magnolia Gilligan},
       year = {2026},
-      note = {R package version 0.6.1},
+      note = {R package version 0.6.2},
       url = {https://j-magnolia.github.io/semestr/},
     }
