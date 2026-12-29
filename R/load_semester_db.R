@@ -193,7 +193,7 @@ set_up_reading <- function(calendar, classes, reading_items,
           tidyr::replace_na(FALSE))
       )
     missing_reading <- calendar |>
-      dplyr::filter(.data$cal_type == "class", ! makeup) |>
+      dplyr::filter(.data$cal_type == "class", ! .data$makeup) |>
       dplyr::pull("cal_id") |>
       setdiff(rd_items$cal_id) |>
       setdiff(empty_groups$cal_id)

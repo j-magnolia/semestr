@@ -228,7 +228,8 @@ schedule_widen <- function(schedule, final_exams, semester,
 
   schedule <- schedule |>
     dplyr::mutate(page = NA_character_) |>
-    dplyr::filter(! is.na(date)) |>
+    dplyr::filter(! is.na(.data$date), ! is.na(.data$key),
+                  ! is.na(.data$id), ! is.na(.data$cal_type) ) |>
     tidyr::pivot_wider(names_from = "cal_type",
                        values_from = c("id", "key", "page")) |>
     dplyr::select(-dplyr::any_of(c("page_exam", "page_holiday"))) |>

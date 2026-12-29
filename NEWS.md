@@ -1,3 +1,8 @@
+# semestr 0.6.2
+
+* Fixed errors widening the schedule when there were items with NA
+  for the `date`, `id`, `key`, or `cal_type`.
+
 # semestr 0.6.1
 
 * Fixed errors where magrittr used `.`, to make code work with native
