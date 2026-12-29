@@ -16,7 +16,7 @@ URL: https://j-magnolia.github.io/semestr/,
      https://github.com/j-magnolia/semestr
 BugReports: https://github.com/j-magnolia/semestr/issues
 Depends:
-    R (>= 4.1)
+    R (>= 4.2)
 Imports: 
     assertthat (>= 0.2),
     DBI (>= 1.0),
